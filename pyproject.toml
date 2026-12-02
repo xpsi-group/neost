@@ -8,9 +8,9 @@ name = 'NEoST'
 authors = [{name = 'NEoST core team', email='A.L.Watts@uva.nl'}]
 version = '3.0.0'
 dependencies = ['numpy', 'scipy', 'matplotlib', 'numba', 'seaborn', 'corner', 'pymultinest', 'pytest', 'kalepy', 'jupyter', 'mpi4py']
-license = {file = 'LICENCE'}
+license = {file = 'LICENSE'}
 description = 'NEoST: An open-source code for dense matter equation of state inference via nested sampling.'
-readme = 'README.md'
+readme = 'README.rst'
 classifiers = ['Intended Audience :: Science/Research',
               'Operating System :: Mac OS X, Linux',
               'License :: OSI Approved :: GNU GPLv3 License',

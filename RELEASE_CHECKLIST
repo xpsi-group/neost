@@ -1,0 +1,6 @@
+1. Update version number in pyproject.toml
+2. Update .zenodo.json, in particular the version number to match pyproject.toml
+3. Add entry to CHANGELOG
+4. ...
+
+(To be completed)
