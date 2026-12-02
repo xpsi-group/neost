@@ -40,6 +40,7 @@ improvements.
 
 * Svenja Greif
 * Kai Hebeler
+* Anna Hensel
 * Mariska Hoogkamer
 * Daniela Huppenkothen
 * Lucien Mauviard
