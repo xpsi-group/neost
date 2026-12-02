@@ -1,6 +1,9 @@
-1. Update version number in pyproject.toml
-2. Update .zenodo.json, in particular the version number to match pyproject.toml
-3. Add entry to CHANGELOG
-4. ...
-
-(To be completed)
+1. Update version number in pyproject.toml.
+2. Update .zenodo.json, in particular the version number to match pyproject.toml.
+3. Does this release address any open issues? If so, close them.
+4. Are there publications to be added to docs/source/applications.rst?
+5. Are there people to be added to docs/source/acknowledgements.rst?
+6. Make a clean install in a clean environment and run the tests.
+7. Can this checklist be improved? If yes, do so.
+8. Is the latest Python version included in .github/workflows/ci_tests.yml? Can an old Python version be removed?
+9. Add entry to CHANGELOG.
